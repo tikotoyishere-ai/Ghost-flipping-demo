@@ -1,0 +1,108 @@
+body {
+  background-color: darkgray;
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+}
+
+.main-box {
+  position: relative;
+  background-color: grey;
+  font-family: cursive;
+  font-size: 100px;
+  width: 1000px;
+  height: 750px;
+  border-radius: 20%;
+  padding: 10;
+   border: 3px solid black;
+
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  gap: 20px;  
+
+}
+
+.main-btn {
+  position: relative;
+  font-family: cursive;
+  padding: 12px 40px;
+  font-size: 30px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  border: 3px solid black;
+
+  background: #555;
+  color: black;
+}
+
+.main-btn:hover {
+  background: #333;
+}
+.second-btn {
+  font-family: cursive;
+  padding: 12px 40px;
+  background: #555;
+  font-size: 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: 3px solid black;
+  color: black;
+}
+
+.second-btn:hover {
+  background: #333;
+}
+
+.third-btn {
+  font-family: cursive;
+  padding: 12px 40px;
+  background: #555;
+  font-size: 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: 3px solid black;
+  color: black;
+}
+
+.third-btn:hover {
+  background: #333;
+}
+
+.fourth-btn {
+  font-family: cursive;
+  padding: 12px 40px;
+  background: #555;
+  font-size: 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: 3px solid black;
+  color: black;
+}
+
+.fourth-btn:hover {
+  background: #333;
+}
+
+.ghost-img {
+  position: absolute;
+  top: 20px;
+  right: 80px; /* ← bigger number = more left */
+  width: 100px;
+  z-index: 10;
+}
+
+.corner-text {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 14px;
+  color: #333;
+  opacity: 0.7;
+  font-family: Arial, sans-serif;
+}
